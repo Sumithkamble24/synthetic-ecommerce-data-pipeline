@@ -1,0 +1,101 @@
+user_id,name,email,age,city,signup_date
+1,Katherine Thomas,katherine.thomas1@email.com,19,Wichita,2025-02-06
+2,Ashley Walker,ashley.walker2@email.com,26,Wichita,2025-08-02
+3,Gregory Long,gregory.long3@email.com,75,Sacramento,2025-08-17
+4,Nicole Cruz,nicole.cruz4@email.com,20,Los Angeles,2025-08-11
+5,Margaret Young,margaret.young5@email.com,50,Omaha,2025-10-18
+6,Pamela Ramirez,pamela.ramirez6@email.com,63,Virginia Beach,2023-11-27
+7,Brenda Parker,brenda.parker7@email.com,32,Louisville,2024-03-21
+8,Emily Bell,emily.bell8@email.com,73,New York,2025-06-04
+9,Carolyn Cruz,carolyn.cruz9@email.com,39,Seattle,2025-06-08
+10,Margaret Jimenez,margaret.jimenez10@email.com,39,San Antonio,2025-08-12
+11,Timothy Wilson,timothy.wilson11@email.com,40,Detroit,2024-03-06
+12,Kimberly Bell,kimberly.bell12@email.com,20,Cleveland,2024-08-01
+13,Jonathan Taylor,jonathan.taylor13@email.com,80,Portland,2025-08-26
+14,Stephen Flores,stephen.flores14@email.com,71,Raleigh,2024-02-20
+15,Douglas Carter,douglas.carter15@email.com,54,Fort Worth,2023-11-24
+16,William Garcia,william.garcia16@email.com,60,Charlotte,2025-01-22
+17,David Young,david.young17@email.com,73,San Antonio,2024-10-21
+18,Emily Stewart,emily.stewart18@email.com,58,Nashville,2025-06-01
+19,Deborah Mitchell,deborah.mitchell19@email.com,31,Miami,2025-02-14
+20,Carolyn Hughes,carolyn.hughes20@email.com,59,Phoenix,2024-03-01
+21,Katherine White,katherine.white21@email.com,52,Cleveland,2025-03-09
+22,Christopher Morris,christopher.morris22@email.com,42,Seattle,2024-01-29
+23,Raymond Kelly,raymond.kelly23@email.com,32,Oakland,2024-12-17
+24,Kelly Powell,kelly.powell24@email.com,67,Houston,2025-03-25
+25,Victoria Jones,victoria.jones25@email.com,69,Boston,2024-09-30
+26,Paul Rodriguez,paul.rodriguez26@email.com,31,Mesa,2024-12-27
+27,Margaret Bennett,margaret.bennett27@email.com,49,Oklahoma City,2024-01-26
+28,Ryan Martin,ryan.martin28@email.com,34,Dallas,2025-03-07
+29,Maria Kelly,maria.kelly29@email.com,52,Indianapolis,2024-03-26
+30,Edward Kim,edward.kim30@email.com,43,Nashville,2025-04-04
+31,Sarah Ortiz,sarah.ortiz31@email.com,49,Philadelphia,2025-09-27
+32,Douglas Thomas,douglas.thomas32@email.com,27,Raleigh,2025-06-04
+33,Julie Hughes,julie.hughes33@email.com,45,Omaha,2025-09-10
+34,Stephanie Gomez,stephanie.gomez34@email.com,56,Baltimore,2024-05-22
+35,Steven Reed,steven.reed35@email.com,73,New York,2023-12-19
+36,Patrick Thomas,patrick.thomas36@email.com,61,Sacramento,2025-02-14
+37,Jerry James,jerry.james37@email.com,39,San Diego,2025-01-18
+38,Laura Thompson,laura.thompson38@email.com,47,New York,2025-02-18
+39,Nicholas Jimenez,nicholas.jimenez39@email.com,29,Tucson,2025-07-29
+40,Joan Chavez,joan.chavez40@email.com,37,Raleigh,2024-06-13
+41,Helen Ramirez,helen.ramirez41@email.com,27,Nashville,2025-06-02
+42,Brenda Jenkins,brenda.jenkins42@email.com,77,Fresno,2025-11-14
+43,Scott Baker,scott.baker43@email.com,49,Los Angeles,2025-07-23
+44,George Bell,george.bell44@email.com,37,San Francisco,2025-09-16
+45,Donald Howard,donald.howard45@email.com,78,Philadelphia,2025-08-19
+46,Virginia Cook,virginia.cook46@email.com,70,Phoenix,2024-05-18
+47,Jerry Moore,jerry.moore47@email.com,26,Miami,2024-07-16
+48,Stephen White,stephen.white48@email.com,34,Fresno,2024-03-03
+49,Edward Robinson,edward.robinson49@email.com,77,Sacramento,2023-12-09
+50,Betty Sanders,betty.sanders50@email.com,37,Oklahoma City,2023-12-28
+51,Christine Roberts,christine.roberts51@email.com,46,Fresno,2024-08-09
+52,Jessica King,jessica.king52@email.com,32,Phoenix,2024-12-03
+53,John Cox,john.cox53@email.com,53,Charlotte,2024-03-22
+54,Mark Smith,mark.smith54@email.com,22,Tulsa,2024-02-07
+55,Linda Young,linda.young55@email.com,22,Chicago,2024-12-11
+56,Elizabeth Ortiz,elizabeth.ortiz56@email.com,33,Seattle,2023-12-30
+57,Gary Robinson,gary.robinson57@email.com,52,Dallas,2024-04-09
+58,Emma Morales,emma.morales58@email.com,33,Milwaukee,2024-09-24
+59,Matthew Wilson,matthew.wilson59@email.com,24,Miami,2024-08-30
+60,Melissa Cruz,melissa.cruz60@email.com,44,Baltimore,2025-09-20
+61,Gregory Bennett,gregory.bennett61@email.com,80,Virginia Beach,2025-08-06
+62,Linda Turner,linda.turner62@email.com,64,El Paso,2025-07-26
+63,Ashley Clark,ashley.clark63@email.com,30,Sacramento,2024-08-12
+64,Sarah Cruz,sarah.cruz64@email.com,29,Seattle,2024-07-29
+65,Ashley Martinez,ashley.martinez65@email.com,46,Kansas City,2025-08-06
+66,Michael Bennett,michael.bennett66@email.com,52,New York,2025-08-11
+67,Dennis Allen,dennis.allen67@email.com,28,Las Vegas,2024-07-05
+68,Amy Robinson,amy.robinson68@email.com,73,Oklahoma City,2025-09-15
+69,Nancy Gomez,nancy.gomez69@email.com,18,Portland,2025-02-16
+70,Tyler Perry,tyler.perry70@email.com,47,Denver,2024-09-07
+71,Carolyn Myers,carolyn.myers71@email.com,68,Kansas City,2024-01-07
+72,Janet Cook,janet.cook72@email.com,27,Fort Worth,2025-01-15
+73,Margaret Davis,margaret.davis73@email.com,55,Wichita,2024-05-08
+74,Linda Ross,linda.ross74@email.com,38,Houston,2025-09-24
+75,Justin Murphy,justin.murphy75@email.com,50,Fresno,2025-06-06
+76,Linda Ortiz,linda.ortiz76@email.com,23,Jacksonville,2025-09-05
+77,Scott Rodriguez,scott.rodriguez77@email.com,61,San Francisco,2024-09-27
+78,Jessica Howard,jessica.howard78@email.com,33,Atlanta,2024-03-16
+79,Jennifer Brooks,jennifer.brooks79@email.com,23,Las Vegas,2024-01-11
+80,Justin Howard,justin.howard80@email.com,51,Boston,2025-02-20
+81,Anthony Mendoza,anthony.mendoza81@email.com,63,Boston,2025-03-15
+82,Kimberly Evans,kimberly.evans82@email.com,26,Miami,2024-01-24
+83,Joshua Stewart,joshua.stewart83@email.com,38,Arlington,2025-09-01
+84,Mary Stewart,mary.stewart84@email.com,57,Mesa,2025-08-04
+85,Elizabeth Peterson,elizabeth.peterson85@email.com,31,Tucson,2025-02-16
+86,Thomas Campbell,thomas.campbell86@email.com,74,Phoenix,2025-03-09
+87,Deborah Hill,deborah.hill87@email.com,28,Louisville,2024-05-07
+88,Alexander Green,alexander.green88@email.com,57,Virginia Beach,2024-05-22
+89,Mary Mendoza,mary.mendoza89@email.com,70,Kansas City,2025-01-12
+90,Frank Anderson,frank.anderson90@email.com,78,Dallas,2025-02-17
+91,Joseph Anderson,joseph.anderson91@email.com,65,Kansas City,2025-06-08
+92,Paul Hill,paul.hill92@email.com,56,Columbus,2024-11-28
+93,Anthony Hughes,anthony.hughes93@email.com,58,Indianapolis,2024-06-15
+94,Gary Wright,gary.wright94@email.com,75,Houston,2025-08-12
+95,Katherine Cruz,katherine.cruz95@email.com,71,Seattle,2025-09-30
+96,James Hall,james.hall96@email.com,67,Dallas,2024-02-01
+97,Kimberly Thompson,kimberly.thompson97@email.com,65,Louisville,2024-04-29
+98,Alexander Cruz,alexander.cruz98@email.com,53,New York,2025-07-23
+99,Elizabeth Price,elizabeth.price99@email.com,75,San Jose,2024-05-05
+100,Robert Roberts,robert.roberts100@email.com,55,Kansas City,2025-06-16

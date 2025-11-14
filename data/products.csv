@@ -1,0 +1,101 @@
+product_id,product_name,category,price
+1,Sofa Pro,Furniture,619.98
+2,Shorts Deluxe,Clothing,1365.72
+3,Tent Basic,Sports & Outdoors,1947.8
+4,Mystery Classic,Books,1952.53
+5,Video Game Pro,Toys & Games,362.82
+6,Printer Paper Deluxe,Office Supplies,537.28
+7,Backpack Pro,Sports & Outdoors,1717.89
+8,Brake Pad Ultra,Automotive,702.57
+9,Brake Pad Pro,Automotive,1321.77
+10,Running Shoes Standard,Shoes,1729.38
+11,Juice Basic,Food & Beverages,1360.64
+12,Motorola Pro,Cell Phones,235.11
+13,Chocolate Standard,Food & Beverages,81.32
+14,Vacuum Cleaner Elite,Appliances,1458.45
+15,Printer Paper Premium,Office Supplies,773.46
+16,Chromebook Standard,Computers,93.55
+17,Chair Deluxe,Furniture,731.62
+18,Rug Elite,Home & Garden,1328.46
+19,Bicycle Standard,Sports & Outdoors,1335.45
+20,Printer Paper Standard,Office Supplies,1111.05
+21,Face Mask Basic,Health & Beauty,1356.25
+22,LEGO Set Basic,Toys & Games,1098.13
+23,Smart Watch Standard,Electronics,424.31
+24,Mini PC Ultra,Computers,886.36
+25,Sunscreen Classic,Health & Beauty,1319.41
+26,Pet Bowl Premium,Pet Supplies,1637.75
+27,Car Mat Deluxe,Automotive,1614.09
+28,Novel Pro,Books,493.46
+29,Piano Ultra,Musical Instruments,831.81
+30,Chromebook Basic,Computers,991.28
+31,Oil Filter Pro,Automotive,1785.86
+32,Backpack Deluxe,Sports & Outdoors,355.89
+33,Accounting Software Pro,Software,1117.02
+34,Dumbbells Classic,Sports & Outdoors,1603.83
+35,VPN Ultra,Software,1227.24
+36,Cloud Storage Ultra,Software,1794.93
+37,Keyboard Standard,Musical Instruments,1504.79
+38,Pasta Deluxe,Food & Beverages,552.82
+39,Curtains Deluxe,Home & Garden,547.07
+40,Pen Set Classic,Office Supplies,305.91
+41,Sandals Deluxe,Shoes,133.14
+42,Bed Frame Ultra,Furniture,834.47
+43,Face Mask Basic,Health & Beauty,1810.15
+44,Desktop PC Basic,Computers,956.57
+45,Watch Basic,Jewelry,1707.63
+46,Desk Ultra,Furniture,442.75
+47,Coffee Table Pro,Furniture,780.77
+48,Sandals Ultra,Shoes,1839.49
+49,Refrigerator Basic,Appliances,1185.83
+50,Laptop Basic,Electronics,275.72
+51,Stroller Pro,Baby Products,524.01
+52,File Folder Ultra,Office Supplies,657.06
+53,Flats Basic,Shoes,508.28
+54,Wall Art Pro,Home & Garden,1499.3
+55,Shorts Deluxe,Clothing,1302.04
+56,T-Shirt Deluxe,Clothing,402.72
+57,Tablet Deluxe,Electronics,256.81
+58,Tennis Racket Ultra,Sports & Outdoors,1400.43
+59,Earrings Premium,Jewelry,1556.69
+60,LEGO Set Premium,Toys & Games,1159.48
+61,Pet Shampoo Basic,Pet Supplies,1883.23
+62,Moisturizer Deluxe,Health & Beauty,208.29
+63,Cat Litter Pro,Pet Supplies,697.67
+64,Bed Frame Premium,Furniture,1014.39
+65,Notebook Basic,Office Supplies,1645.55
+66,Backpack Elite,Sports & Outdoors,1272.99
+67,Stroller Basic,Baby Products,356.39
+68,Game Ultra,Software,932.42
+69,Workstation Elite,Computers,1704.17
+70,Curtains Ultra,Home & Garden,491.51
+71,Car Seat Elite,Baby Products,62.26
+72,Stapler Ultra,Office Supplies,428.18
+73,Juice Standard,Food & Beverages,1761.24
+74,Coffee Deluxe,Food & Beverages,175.8
+75,Coffee Table Deluxe,Furniture,1382.77
+76,Keyboard Pro,Musical Instruments,190.64
+77,Dash Cam Deluxe,Automotive,615.88
+78,Mini PC Ultra,Computers,1109.18
+79,Brooch Elite,Jewelry,706.86
+80,Pacifier Standard,Baby Products,506.55
+81,Tennis Racket Elite,Sports & Outdoors,243.51
+82,Google Pixel Deluxe,Cell Phones,436.69
+83,Flute Standard,Musical Instruments,1961.12
+84,Toothbrush Deluxe,Health & Beauty,724.96
+85,Dog Food Classic,Pet Supplies,552.25
+86,Sweater Classic,Clothing,1277.55
+87,Piano Pro,Musical Instruments,1150.26
+88,Keyboard Ultra,Musical Instruments,684.71
+89,Sweater Ultra,Clothing,232.6
+90,Vase Ultra,Home & Garden,152.79
+91,Dress Classic,Clothing,1623.23
+92,Cat Litter Deluxe,Pet Supplies,241.31
+93,Desk Basic,Furniture,903.78
+94,Pacifier Basic,Baby Products,614.23
+95,Refrigerator Premium,Appliances,1895.44
+96,Makeup Kit Standard,Health & Beauty,1322.55
+97,Doll Classic,Toys & Games,1106.22
+98,Board Game Basic,Toys & Games,903.75
+99,Air Conditioner Standard,Appliances,70.12
+100,Pet Bed Ultra,Pet Supplies,147.0
